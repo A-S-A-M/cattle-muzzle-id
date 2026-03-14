@@ -1,0 +1,23 @@
+prepare:
+  img_size: 224
+  test_split: 0.1
+  min_images_per_class: 3
+
+transform:
+  hog_pixels_per_cell: 8
+  hog_cells_per_block: 2
+  augment_flip: true
+
+train_ml:
+  svm_kernel: rbf
+  svm_C: 10
+
+train_mlp:
+  hidden_dim: 256
+  epochs: 20
+  lr: 0.001
+
+train_cnn:
+  model: mobilenet_v2
+  epochs: 10
+  lr: 0.0003
